@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  margin: 2rem;
+  color: #0f172a;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #0284c7;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.galeria img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #e2e8f0;
+  transition: transform 0.2s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  border-color: #0ea5e9;
+}
